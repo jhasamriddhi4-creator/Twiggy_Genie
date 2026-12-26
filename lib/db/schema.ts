@@ -39,6 +39,8 @@ export const tokens = pgTable("tokens", {
 export const carts = pgTable("carts", {
   userId: owner().primaryKey(),
   restaurantId: text("restaurant_id").notNull().references(() => restaurants.id),
+  extraAllergens: text("extra_allergens").array().notNull().default(sql`'{}'`), // request limits, only ever added to
+  maxTotal: integer("max_total"),
 });
 export const cartItems = pgTable("cart_items", {
   userId: uuid("user_id").notNull().references(() => carts.userId, { onDelete: "cascade" }),
