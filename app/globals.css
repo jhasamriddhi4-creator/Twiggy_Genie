@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap");
+:root { --bg:#f7faf6; --ink:#14241c; --leaf:#145c3a; --haldi:#f5bd1f; --card:#fff; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1c16; --ink:#eaf3ec; --leaf:#5fc28d; --haldi:#f5bd1f; --card:#182a21; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 "Bricolage Grotesque", system-ui, sans-serif; }
+h1 { color:var(--leaf); margin:.2rem 0; } h2 { font-size:1.1rem; }
+input, select, button { font:inherit; color:inherit; padding:.6rem .8rem; border:1px solid var(--leaf); border-radius:8px; background:var(--card); }
+button { background:var(--haldi); color:#14241c; border-color:var(--haldi); cursor:pointer; }
+button.link { background:none; border:0; color:var(--leaf); text-decoration:underline; }
+.auth { display:grid; gap:.6rem; max-width:22rem; margin:3rem auto; padding:0 1rem; }
+.shop { display:grid; grid-template-columns:1fr 20rem; gap:1rem; height:100dvh; padding:1rem; }
+main { display:flex; flex-direction:column; gap:.6rem; min-height:0; } header, main form { display:flex; gap:.5rem; justify-content:space-between; }
+main form input { flex:1; min-width:0; }
+.chat { flex:1; overflow:auto; } .chat p { white-space:pre-wrap; } .user { margin-left:auto; max-width:75%; width:fit-content; background:var(--card); padding:0 .9rem; border-radius:12px; }
+pre { overflow:auto; max-height:12rem; font-size:.75rem; }
+aside { background:var(--card); padding:1rem; overflow:auto; border-top:6px dashed var(--haldi); font-variant-numeric:tabular-nums; }
+ul { list-style:none; padding:0; } li { display:flex; justify-content:space-between; gap:1rem; padding:.3rem 0; } .total { border-top:2px solid var(--ink); font-weight:700; }
+@media (max-width:700px) { .shop { grid-template-columns:1fr; grid-template-rows:1fr auto; } aside { max-height:30dvh; } }
