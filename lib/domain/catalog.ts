@@ -42,7 +42,7 @@ export async function searchRestaurants(db: Db, userId: string, f: Filters = {})
   for (const { restaurants: r, dishes: d } of rows) {
     if (unsafeReason(d, u.diet, avoid)) continue;
     if (f.cuisine && r.cuisine.toLowerCase() !== f.cuisine.toLowerCase()) continue;
-    if (q && !d.name.toLowerCase().includes(q)) continue;
+    if (q && !d.name.toLowerCase().includes(q) && !r.name.toLowerCase().includes(q)) continue;
     if (f.vegOnly && d.vegType !== "veg") continue;
     if (d.spiceLevel < (f.minSpice ?? 0) || d.spiceLevel > (f.maxSpice ?? 5)) continue;
     if (d.price > (f.maxPrice ?? Infinity) || r.rating < (f.minRating ?? 0)) continue;
