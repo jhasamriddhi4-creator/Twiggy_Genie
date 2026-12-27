@@ -6,7 +6,7 @@ Order food from any MCP assistant, or from Genie, our web chat.
 - Design: [ARCHITECTURE.md](ARCHITECTURE.md)
 
 ## Test login
-Email `ADD_DEMO_EMAIL`, password `ADD_DEMO_PASSWORD` (a throwaway demo account).
+Email `akash9@gmail.com`, password `#Aakash009` (a throwaway demo account).
 
 ## Get an MCP test token
 ```
