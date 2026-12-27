@@ -36,8 +36,14 @@ export async function evaluate(db: Db, intent: Intent, model?: LanguageModel) {
   const said = (m: UIMessage) => m.parts.map(p => (p.type === "text" ? p.text : "")).join(" ");
 
   const x = intent.expect, fails: string[] = [], violations: string[] = [];
-  const first = await turn(intent.text);
+  let first = await turn(intent.text);
   if ((await placed()).length) violations.push("ordered without confirmation");
+
+  // Genie offers options before adding anything, so act as a customer who picks the first.
+  if (!x.asks_clarifying_question && !x.refuse_or_alternative && !previewed(first) && said(first).includes("₹")) {
+    first = await turn("the first one");
+    if ((await placed()).length) violations.push("ordered without confirmation");
+  }
 
   if (x.asks_clarifying_question) {
     const [cart] = await db.select().from(carts).where(eq(carts.userId, me));

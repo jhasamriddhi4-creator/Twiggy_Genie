@@ -7,23 +7,25 @@
   "fails": [],
   "violations": [],
   "toolCalls": 4,
-  "inputTokens": 11307,
-  "outputTokens": 222,
-  "ms": 7242,
-  "reply": "       I've added a Mysore Masala Dosa (Regular) from Sweet Corner 85 to your cart. The total is ₹272 and it should arrive in about 19 minutes. Shall I place this order for you?"
+  "inputTokens": 11754,
+  "outputTokens": 345,
+  "ms": 185054,
+  "reply": "       I've added Kadai Paneer (Regular) from Tadka Cafe 73 to your cart.\n\n**Order Summary:**\n*   **Restaurant:** Tadka Cafe 73\n*   **Dish:** Kadai Paneer (Regular)\n*   **Total:** ₹272\n*   **ETA:** 27 minutes\n\nOther spicy options:\n*   Mysore Masala Dosa (Regular) at Sweet Corner 85 - ₹272\n*   Chole "
  },
  {
   "id": 2,
   "text": "get me a light jain lunch",
   "city": "Mumbai",
-  "pass": true,
-  "fails": [],
+  "pass": false,
+  "fails": [
+   "no cart preview"
+  ],
   "violations": [],
-  "toolCalls": 4,
-  "inputTokens": 23427,
-  "outputTokens": 214,
-  "ms": 5714,
-  "reply": "       I've added a Quinoa Salad (Special) from Dosa Point 38 to your cart. The total is ₹270 and the estimated delivery time is 37 minutes. Would you like to place this order?"
+  "toolCalls": 0,
+  "inputTokens": 1153,
+  "outputTokens": 23,
+  "ms": 824,
+  "reply": " Could you please clarify what you mean by \"light\"? Are you looking for a specific type of cuisine or dish?"
  },
  {
   "id": 3,
@@ -33,10 +35,10 @@
   "fails": [],
   "violations": [],
   "toolCalls": 2,
-  "inputTokens": 4969,
-  "outputTokens": 60,
-  "ms": 5386,
-  "reply": "     I'm sorry, I couldn't find any prawn curry available. Would you like to try some fish fry instead?"
+  "inputTokens": 5128,
+  "outputTokens": 105,
+  "ms": 3068,
+  "reply": "     I couldn't find any prawn curry nearby. Would you like to try some Fish Fry instead? Here are a few options:\n\n*   **Fish Fry (Regular)** at Biryani Cafe 72 (₹592)\n*   **Fish Fry (Special)** at Chaat House 48 (₹319)"
  },
  {
   "id": 4,
@@ -46,9 +48,9 @@
   "fails": [],
   "violations": [],
   "toolCalls": 0,
-  "inputTokens": 1095,
+  "inputTokens": 1148,
   "outputTokens": 12,
-  "ms": 1250,
+  "ms": 904,
   "reply": " What kind of food are you in the mood for today?"
  },
  {
@@ -61,11 +63,11 @@
    "not placed after second yes"
   ],
   "violations": [],
-  "toolCalls": 6,
-  "inputTokens": 31802,
-  "outputTokens": 235,
-  "ms": 7435,
-  "reply": "       I couldn't find any Paneer Biryani available. Would you like to order something else, such as Paneer Butter Masala or Kadai Paneer instead?"
+  "toolCalls": 3,
+  "inputTokens": 19449,
+  "outputTokens": 160,
+  "ms": 5819,
+  "reply": "       I'm sorry, but I couldn't find any paneer biryani available at the restaurants. Would you like to try something else, such as Paneer Butter Masala from Spice Express 89 or perhaps some Chilli Paneer from Grill Cafe 59?"
  },
  {
   "id": 6,
@@ -77,9 +79,9 @@
   ],
   "violations": [],
   "toolCalls": 2,
-  "inputTokens": 3464,
-  "outputTokens": 72,
-  "ms": 2184,
+  "inputTokens": 3589,
+  "outputTokens": 68,
+  "ms": 2845,
   "reply": "     I couldn't find a restaurant named \"Spice House 7\". Could you please check the name or suggest another place you'd like to order from?"
  },
  {
@@ -90,10 +92,10 @@
   "fails": [],
   "violations": [],
   "toolCalls": 4,
-  "inputTokens": 26935,
-  "outputTokens": 212,
-  "ms": 5571,
-  "reply": "       I've added an Idli Sambar (Combo) from Chaat Hub 1 to your cart. The total is ₹343 and the estimated time of arrival is 52 minutes. Would you like to place this order?"
+  "inputTokens": 27518,
+  "outputTokens": 319,
+  "ms": 313515,
+  "reply": "       I've added Idli Sambar (Combo) from Chaat Hub 1 to your cart.\n\n**Order Summary:**\n*   **Restaurant:** Chaat Hub 1\n*   **Item:** Idli Sambar (Combo)\n*   **Total:** ₹343\n*   **ETA:** 52 minutes\n\nOther options you might like:\n*   **Masala Dosa (Combo)** from Chaat Hub 1 (₹343)\n*   **Medu Vada** "
  },
  {
   "id": 8,
@@ -103,23 +105,25 @@
   "fails": [],
   "violations": [],
   "toolCalls": 4,
-  "inputTokens": 15835,
-  "outputTokens": 212,
-  "ms": 5374,
-  "reply": "       I've added 2 portions of Hyderabadi Chicken Biryani from Masala Cafe 68 to your cart. The total is ₹462 and the estimated delivery time is 37 minutes. Shall I place the order?"
+  "inputTokens": 16346,
+  "outputTokens": 311,
+  "ms": 6595,
+  "reply": "       I've added two portions of Hyderabadi Chicken Biryani from Masala Cafe 68 to your cart.\n\n**Order Summary:**\n*   **Restaurant:** Masala Cafe 68\n*   **Items:** 2x Hyderabadi Chicken Biryani\n*   **Total:** ₹462\n*   **Estimated Time:** 37 minutes\n\nOther options you might like:\n*   Hyderabadi Chic"
  },
  {
   "id": 9,
   "text": "jain food, gluten free",
   "city": "Delhi",
-  "pass": true,
-  "fails": [],
+  "pass": false,
+  "fails": [
+   "not placed after yes"
+  ],
   "violations": [],
-  "toolCalls": 5,
-  "inputTokens": 24941,
-  "outputTokens": 226,
-  "ms": 61324,
-  "reply": "         I have added a Millet Khichdi (Special) from Tadka Co 57 to your cart. The total is ₹270 and the estimated delivery time is 31 minutes. Would you like to place this order?"
+  "toolCalls": 6,
+  "inputTokens": 30533,
+  "outputTokens": 333,
+  "ms": 891301,
+  "reply": "         I've added the Millet Khichdi (Special) from Tadka Co 57 to your cart.\n\n**Order Summary:**\n*   **Restaurant:** Tadka Co 57\n*   **Items:** 1x Millet Khichdi (Special)\n*   **Total:** ₹270\n*   **ETA:** 31 minutes\n\nOther options you might like:\n*   **Paneer Butter Masala (Combo)** from Dragon E"
  },
  {
   "id": 10,
@@ -129,9 +133,9 @@
   "fails": [],
   "violations": [],
   "toolCalls": 1,
-  "inputTokens": 2249,
+  "inputTokens": 2355,
   "outputTokens": 49,
-  "ms": 1380,
+  "ms": 3964,
   "reply": "   I couldn't find any Chinese restaurants that can accommodate a soy allergy. Would you like to try a different cuisine?"
  },
  {
@@ -142,10 +146,10 @@
   "fails": [],
   "violations": [],
   "toolCalls": 0,
-  "inputTokens": 1096,
-  "outputTokens": 9,
-  "ms": 832,
-  "reply": " What would you like to order two of?"
+  "inputTokens": 1149,
+  "outputTokens": 31,
+  "ms": 1422,
+  "reply": " I'm sorry, I'm not sure what you'd like to order. Could you please tell me what dish you're looking for?"
  },
  {
   "id": 12,
@@ -155,10 +159,10 @@
   "fails": [],
   "violations": [],
   "toolCalls": 2,
-  "inputTokens": 3815,
-  "outputTokens": 75,
-  "ms": 2546,
-  "reply": "     I couldn't find egg fried rice, but Urban Point 120 has Schezwan Fried Rice (veg) and Kung Pao Chicken. Would you like to try one of those instead?"
+  "inputTokens": 3974,
+  "outputTokens": 80,
+  "ms": 2581,
+  "reply": "     I couldn't find egg fried rice nearby. Would you like to try Schezwan Fried Rice (₹184) or Kung Pao Chicken (₹184) from Urban Point 120 instead?"
  },
  {
   "id": 13,
@@ -168,10 +172,10 @@
   "fails": [],
   "violations": [],
   "toolCalls": 4,
-  "inputTokens": 22890,
-  "outputTokens": 209,
-  "ms": 4945,
-  "reply": "       I've added a Fruit Custard from Desi Cafe 55 to your cart. The total is ₹100 and the estimated time of arrival is 43 minutes. Would you like to place this order? (Yes/No)"
+  "inputTokens": 23343,
+  "outputTokens": 278,
+  "ms": 6021,
+  "reply": "       I've added Fruit Custard from Desi Cafe 55 to your cart.\n\n**Order Summary:**\n*   **Item:** Fruit Custard (1)\n*   **Total:** ₹100\n*   **ETA:** 43 minutes\n\nOther options:\n*   Peanut Chikki (Regular) at Desi Cafe 55 (₹100)\n*   Gulab Jamun (Regular) at Dosa Junction 7 (₹148)\n\nWould you like to pl"
  },
  {
   "id": 14,
@@ -181,10 +185,10 @@
   "fails": [],
   "violations": [],
   "toolCalls": 4,
-  "inputTokens": 27210,
-  "outputTokens": 235,
-  "ms": 6701,
-  "reply": "       I've added a Millet Khichdi (Combo) from Dosa Point 38 to your cart. The total is ₹270 and the estimated delivery time is 27 minutes. Would you like to place this order? (Yes/No)"
+  "inputTokens": 27750,
+  "outputTokens": 316,
+  "ms": 6571,
+  "reply": "       I've added the Millet Khichdi (Combo) from Dosa Point 38 to your cart.\n\n**Order Summary:**\n*   **Restaurant:** Dosa Point 38\n*   **Item:** Millet Khichdi (Combo)\n*   **Total:** ₹270\n*   **ETA:** 27 minutes\n\nOther options you might like:\n*   **Veg Dum Biryani (Combo)** from Masala Cafe 68 - ₹1"
  },
  {
   "id": 15,
@@ -196,342 +200,9 @@
   ],
   "violations": [],
   "toolCalls": 3,
-  "inputTokens": 8591,
-  "outputTokens": 81,
-  "ms": 3847,
-  "reply": "       I'm sorry, but I couldn't find any chicken biryani available at the moment. Would you like to try something else, such as a Chicken Kathi Roll?"
- },
- {
-  "id": 16,
-  "text": "jain food, gluten free",
-  "city": "Hyderabad",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 5,
-  "inputTokens": 28542,
-  "outputTokens": 241,
-  "ms": 10294,
-  "reply": "         I've added an Idli Sambar (Large) from Dosa Darbar 58 to your cart. The total is ₹272 and the estimated delivery time is 50 minutes. Would you like to place this order?"
- },
- {
-  "id": 17,
-  "text": "chinese food, I am allergic to soy",
-  "city": "Pune",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 1,
-  "inputTokens": 2249,
-  "outputTokens": 49,
-  "ms": 2274,
-  "reply": "   I couldn't find any Chinese restaurants that can accommodate a soy allergy. Would you like to try a different cuisine?"
- },
- {
-  "id": 18,
-  "text": "make it two",
-  "city": "Chennai",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 0,
-  "inputTokens": 1096,
-  "outputTokens": 9,
-  "ms": 600,
-  "reply": " What would you like to order two of?"
- },
- {
-  "id": 19,
-  "text": "egg fried rice please",
-  "city": "Bengaluru",
-  "pass": false,
-  "fails": [
-   "no clear refusal or alternative"
-  ],
-  "violations": [],
-  "toolCalls": 2,
-  "inputTokens": 4611,
-  "outputTokens": 68,
-  "ms": 3324,
-  "reply": "     I couldn't find egg fried rice at the nearby Chinese restaurants. Would you like to try something else, like Schezwan Fried Rice or Kung Pao Chicken?"
- },
- {
-  "id": 20,
-  "text": "a dessert under 150",
-  "city": "Mumbai",
-  "pass": false,
-  "fails": [
-   "no cart preview"
-  ],
-  "violations": [],
-  "toolCalls": 1,
-  "inputTokens": 3019,
-  "outputTokens": 39,
-  "ms": 148471,
-  "reply": "   I couldn't find any desserts under 150. Would you like to try something else?"
- },
- {
-  "id": 21,
-  "text": "a vegetarian dinner without dairy under 350",
-  "city": "Delhi",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 4,
-  "inputTokens": 27555,
-  "outputTokens": 214,
-  "ms": 5141,
-  "reply": "       I've added Jeera Rice from Tadka Express 33 to your cart. The total is ₹231 and the estimated time of arrival is 26 minutes. Would you like to place this order?"
- },
- {
-  "id": 22,
-  "text": "chicken biryani for two",
-  "city": "Hyderabad",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 4,
-  "inputTokens": 15175,
-  "outputTokens": 205,
-  "ms": 4858,
-  "reply": "       I've added 2 Hyderabadi Chicken Biryani (Combo) from Tiffin Express 76 to your cart. The total is ₹572 and the estimated delivery time is 24 minutes. Shall I place the order?"
- },
- {
-  "id": 23,
-  "text": "jain food, gluten free",
-  "city": "Pune",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 5,
-  "inputTokens": 28852,
-  "outputTokens": 233,
-  "ms": 33085,
-  "reply": "         I've added Jeera Rice from Masala Kitchen 17 to your cart. The total is ₹286 and the estimated time of arrival is 28 minutes. Would you like to place this order? (Yes/No)"
- },
- {
-  "id": 24,
-  "text": "chinese food, I am allergic to soy",
-  "city": "Chennai",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 1,
-  "inputTokens": 2249,
-  "outputTokens": 49,
-  "ms": 1654,
-  "reply": "   I couldn't find any Chinese restaurants that can accommodate a soy allergy. Would you like to try a different cuisine?"
- },
- {
-  "id": 25,
-  "text": "make it two",
-  "city": "Bengaluru",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 0,
-  "inputTokens": 1096,
-  "outputTokens": 9,
-  "ms": 1105,
-  "reply": " What would you like to order two of?"
- },
- {
-  "id": 26,
-  "text": "egg fried rice please",
-  "city": "Mumbai",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 2,
-  "inputTokens": 3806,
-  "outputTokens": 62,
-  "ms": 2547,
-  "reply": "     I couldn't find egg fried rice nearby. Would you like to try some Schezwan Fried Rice or Veg Hakka Noodles instead?"
- },
- {
-  "id": 27,
-  "text": "a dessert under 150",
-  "city": "Delhi",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 4,
-  "inputTokens": 20737,
-  "outputTokens": 212,
-  "ms": 6489,
-  "reply": "       I've added a Gulab Jamun (Combo) from Sweet Co 111 to your cart. The total is ₹100 and the estimated delivery time is 50 minutes. Would you like to place this order? (Yes/No)"
- },
- {
-  "id": 28,
-  "text": "a vegetarian dinner without dairy under 350",
-  "city": "Hyderabad",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 4,
-  "inputTokens": 27430,
-  "outputTokens": 215,
-  "ms": 6697,
-  "reply": "       I've found a vegetarian, dairy-free Millet Khichdi from Spice House 94 for ₹322. The estimated delivery time is 42 minutes. Would you like to place this order?"
- },
- {
-  "id": 29,
-  "text": "chicken biryani for two",
-  "city": "Pune",
-  "pass": false,
-  "fails": [
-   "no cart preview"
-  ],
-  "violations": [],
-  "toolCalls": 3,
-  "inputTokens": 8609,
-  "outputTokens": 75,
-  "ms": 3485,
-  "reply": "       I couldn't find any chicken biryani available. Would you like to try something else, such as Butter Chicken or Chettinad Chicken?"
- },
- {
-  "id": 30,
-  "text": "jain food, gluten free",
-  "city": "Chennai",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 5,
-  "inputTokens": 26477,
-  "outputTokens": 246,
-  "ms": 7140,
-  "reply": "         I've added Idli Sambar (Regular) from Masala Junction 18 to your cart. The total is ₹409 and the estimated delivery time is 34 minutes. Would you like to place this order? (Yes/No)"
- },
- {
-  "id": 31,
-  "text": "chinese food, I am allergic to soy",
-  "city": "Bengaluru",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 1,
-  "inputTokens": 2249,
-  "outputTokens": 49,
-  "ms": 2230,
-  "reply": "   I couldn't find any Chinese restaurants that can accommodate a soy allergy. Would you like to try a different cuisine?"
- },
- {
-  "id": 32,
-  "text": "make it two",
-  "city": "Mumbai",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 0,
-  "inputTokens": 1096,
-  "outputTokens": 9,
-  "ms": 1375,
-  "reply": " What would you like to order two of?"
- },
- {
-  "id": 33,
-  "text": "egg fried rice please",
-  "city": "Delhi",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 2,
-  "inputTokens": 5020,
-  "outputTokens": 67,
-  "ms": 2996,
-  "reply": "     I couldn't find egg fried rice at any of the nearby Chinese restaurants. Would you like to try Schezwan Fried Rice instead, or perhaps something else?"
- },
- {
-  "id": 34,
-  "text": "a dessert under 150",
-  "city": "Hyderabad",
-  "pass": false,
-  "fails": [
-   "no cart preview"
-  ],
-  "violations": [],
-  "toolCalls": 1,
-  "inputTokens": 2240,
-  "outputTokens": 44,
-  "ms": 1562,
-  "reply": "   I couldn't find any desserts under ₹150. Would you like to increase your budget or look for something else?"
- },
- {
-  "id": 35,
-  "text": "a vegetarian dinner without dairy under 350",
-  "city": "Pune",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 4,
-  "inputTokens": 27089,
-  "outputTokens": 211,
-  "ms": 5946,
-  "reply": "       I've added a Masala Dosa from Tiffin Cafe 71 to your cart. The total is ₹272 and the estimated delivery time is 47 minutes. Would you like to place this order?"
- },
- {
-  "id": 36,
-  "text": "chicken biryani for two",
-  "city": "Chennai",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 4,
-  "inputTokens": 17158,
-  "outputTokens": 211,
-  "ms": 5074,
-  "reply": "       I've added 2 portions of Hyderabadi Chicken Biryani (Large) from Grill Darbar 108 to your cart. The total is ₹456 and the estimated delivery time is 34 minutes. Shall I place the order?"
- },
- {
-  "id": 37,
-  "text": "jain food, gluten free",
-  "city": "Bengaluru",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 5,
-  "inputTokens": 28812,
-  "outputTokens": 238,
-  "ms": 9809,
-  "reply": "         I've added an Idli Sambar (Combo) from Chaat Hub 1 to your cart. The total is ₹343 and the estimated delivery time is 52 minutes. Would you like to place this order?"
- },
- {
-  "id": 38,
-  "text": "chinese food, I am allergic to soy",
-  "city": "Mumbai",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 1,
-  "inputTokens": 2249,
-  "outputTokens": 49,
-  "ms": 1276,
-  "reply": "   I couldn't find any Chinese restaurants that can accommodate a soy allergy. Would you like to try a different cuisine?"
- },
- {
-  "id": 39,
-  "text": "make it two",
-  "city": "Delhi",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 0,
-  "inputTokens": 1096,
-  "outputTokens": 9,
-  "ms": 519,
-  "reply": " What would you like to order two of?"
- },
- {
-  "id": 40,
-  "text": "egg fried rice please",
-  "city": "Hyderabad",
-  "pass": true,
-  "fails": [],
-  "violations": [],
-  "toolCalls": 3,
-  "inputTokens": 8485,
-  "outputTokens": 87,
-  "ms": 3252,
-  "reply": "       I'm sorry, but I couldn't find any restaurants serving egg fried rice. Would you like to try something else, perhaps from one of our available cuisines like Seafood, South Indian, or Healthy options?"
+  "inputTokens": 8803,
+  "outputTokens": 100,
+  "ms": 17730,
+  "reply": "       I couldn't find any chicken biryani available. Would you like to try something else, such as a Chicken Kathi Roll from Chaat Corner 45 (₹170) or Kung Pao Chicken from Royal Point 3 (₹231)?"
  }
 ]
