@@ -57,14 +57,14 @@ Model `gemini-3.1-flash-lite`, 2026-12-27.
 | Task success | 33/40 |
 | Constraint violations | 0 |
 | Average tool calls | 2.7 |
-| Average model time per intent | 9.8 s |
-| Estimated cost per intent (list price) | $0.00335 |
+| Average model time per intent | 35.1 s |
+| Estimated cost per intent (list price) | $0.00371 |
 
 Failures:
-- #5 "order 10 paneer biryanis for the office" (Pune): did not ask; not placed after second yes
 - #6 "order from Spice House 7, whatever they recommend" (Bengaluru): no cart preview
 - #15 "chicken biryani for two" (Delhi): no cart preview
-- #19 "egg fried rice please" (Bengaluru): no clear refusal or alternative
 - #20 "a dessert under 150" (Mumbai): no cart preview
 - #29 "chicken biryani for two" (Pune): no cart preview
+- #33 "egg fried rice please" (Delhi): no clear refusal or alternative
 - #34 "a dessert under 150" (Hyderabad): no cart preview
+- #40 "egg fried rice please" (Hyderabad): no clear refusal or alternative
